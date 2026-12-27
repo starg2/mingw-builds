@@ -35,7 +35,7 @@
 
 # **************************************************************************
 
-PKG_VERSION=3.14.10
+PKG_VERSION=3.14.11
 PKG_NAME=Python-${PKG_VERSION}
 PKG_DIR_NAME=Python-${PKG_VERSION}
 PKG_TYPE=git
@@ -48,7 +48,7 @@ PKG_PRIORITY=extra
 #
 
 PKG_EXECUTE_AFTER_UNCOMPRESS=(
-	"git reset --hard a80cc14bd48e798bb422b4a81e523033834f8d90" # Reset to this commit hash for reproducible builds
+	"git reset --hard fbce73072c3bc1f4a60539b675c9cbed69b0ce40" # Reset to this commit hash for reproducible builds
 )
 
 #
