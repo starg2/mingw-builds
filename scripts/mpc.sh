@@ -35,11 +35,11 @@
 
 # **************************************************************************
 
-PKG_VERSION=1.3.1
+PKG_VERSION=1.4.1
 PKG_NAME=$BUILD_ARCHITECTURE-mpc-${PKG_VERSION}-$LINK_TYPE_SUFFIX
 PKG_DIR_NAME=mpc-${PKG_VERSION}
-PKG_TYPE=.tar.gz
-PKG_SHA256=ab642492f5cf882b74aa0cb730cd410a81edcdbec895183ce930e706c1c759b8
+PKG_TYPE=.tar.xz
+PKG_SHA256=91204cd32f164bd3b7c992d4a6a8ce6519511aadab30f78b6982d0bf8d73e931
 PKG_URLS=(
 	"${GNU_URL_PREFIX}/mpc/mpc-${PKG_VERSION}${PKG_TYPE}|sha256:${PKG_SHA256}"
 )
