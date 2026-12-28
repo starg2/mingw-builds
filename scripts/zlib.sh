@@ -35,7 +35,7 @@
 
 # **************************************************************************
 
-PKG_VERSION=1.3.2
+PKG_VERSION=1.4
 PKG_NAME=$PKG_ARCHITECTURE-zlib-${PKG_VERSION}-$LINK_TYPE_SUFFIX
 PKG_DIR_NAME=zlib-${PKG_VERSION}
 PKG_TYPE=.tar.gz
