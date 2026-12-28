@@ -48,7 +48,7 @@ PKG_PRIORITY=prereq
 #
 
 PKG_EXECUTE_AFTER_UNCOMPRESS=(
-	"git reset --hard 061b185964d85198f577ba6d279d0cbd7f010d8a" # Reset to this commit hash for reproducible builds
+	"git reset --hard e77c1b2c855109a4295c64e6a1020bd118bcc447" # Reset to this commit hash for reproducible builds
 )
 
 #
